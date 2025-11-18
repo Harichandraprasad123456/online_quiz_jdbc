@@ -1,0 +1,82 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+   
+    margin: 0;
+    padding-top: 80px; 
+}
+
+
+.navbar {
+    background-color: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 0 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed; 
+    top: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.navbar .nav-links a {
+    color: #4a5568;
+    text-decoration: none;
+    font-size: 16px;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar .nav-links a:hover {
+    color: #667eea;
+}
+
+
+
+
+.container {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.98);
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    width: 90%;
+    max-width: 450px;
+    margin: 40px auto; 
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+h1, h2, h3 { color: #4a5568; font-weight: 600; }
+input[type="text"], input[type="password"] { font-family: 'Poppins', sans-serif; font-size: 16px; padding: 12px 15px; border-radius: 8px; border: 1px solid #ccc; width: 100%; box-sizing: border-box; margin-bottom: 20px; transition: border-color 0.3s, box-shadow 0.3s; }
+input[type="text"]:focus, input[type="password"]:focus { outline: none; border-color: #764ba2; box-shadow: 0 0 8px rgba(118, 75, 162, 0.4); }
+input[type="submit"] { background-color: #20c997; background-image: linear-gradient(135deg, #20c997 0%, #17a2b8 100%); color: white; font-family: 'Poppins', sans-serif; font-weight: 600; border: none; padding: 12px 24px; font-size: 16px; border-radius: 8px; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; }
+input[type="submit"]:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+.button-submit { background-color: #28a745; background-image: linear-gradient(135deg, #28a745 0%, #218838 100%); }
+.button-skip { background-color: #007bff; background-image: linear-gradient(135deg, #007bff 0%, #0056b3 100%); }
+.button-group { display: flex; justify-content: space-between; gap: 15px; margin-top: 20px; }
+.button-group input[type="submit"] { width: 100%; }
+a.button-link { display: inline-block; background-color: #20c997; background-image: linear-gradient(135deg, #20c997 0%, #17a2b8 100%); color: white !important; padding: 15px 30px; font-size: 18px; border-radius: 8px; cursor: pointer; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; margin-top: 15px; }
+a.button-link:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.2); }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+th { background-color: #e2e8f0; }
+.quiz-form { text-align: left; }
+.quiz-form label { font-size: 18px; line-height: 1.6; }
+.quiz-form input[type="radio"] { margin-right: 10px; }
+.timer { font-size: 24px; font-weight: 600; color: #dc3545; margin-bottom: 20px; padding: 10px; border: 2px solid #dc3545; border-radius: 8px; display: inline-block; }
+
